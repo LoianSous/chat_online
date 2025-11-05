@@ -1,0 +1,30 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+     background: #f3f4f6; 
+}
+
+header, footer {
+    padding: 10px;
+}
+
+ul {
+    border: 1px solid #ddd;
+    height: 300px;
+    margin: 10px;
+    background: #fff; 
+}
+
+#messages {
+    list-style: none; 
+    padding: 10px; 
+    height: 300px; 
+    overflow-y: auto; 
+    background: #fff; 
+    margin: 10px; 
+    border: 1px solid #ddd; 
+}
